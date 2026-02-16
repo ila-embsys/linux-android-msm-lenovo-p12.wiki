@@ -13,3 +13,4 @@ make -j16 V=1 O=out CROSS_COMPILE=aarch64-linux-android- CLANG_TRIPLE=aarch64-li
 make -j16 V=1 O=out CROSS_COMPILE=aarch64-linux-android- CLANG_TRIPLE=aarch64-linux-gnu- ARCH=arm64 CC="ccache clang-9" LD=aarch64-linux-android-ld.bfd
 ```
 
+4. The built kernel will be in `out/arch/arm64/boot/Image`
