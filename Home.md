@@ -1,3 +1,11 @@
+# Overview
+
+This repository contains three main branches:
+
+* [tb-q706f](https://github.com/ila-embsys/linux-android-msm-lenovo-p12/commits/tb-q706f) -- the kernel from the original `tb-q706f_opensource_tb-q706f_s410005_220715_row` archive downloaded from the Lenovo Open Source Portal. It has no other modifications.
+* [tb371fc](https://github.com/ila-embsys/linux-android-msm-lenovo-p12/commits/tb371fc) -- the patches on top of the `tb-q706f` branch primarily made to experiment with launching original Android. It contains the driver for the Novatek display and fixes for building and running. See the git commits history for details.
+* [tb371fc-desktop-linux](https://github.com/ila-embsys/linux-android-msm-lenovo-p12/commits/tb371fc-desktop-linux) -- the patches on top of the `tb371fc` branch to run a desktop version of Linux.
+
 # Building kernel
 
 1. Download `Open Source Code for Tab P12 Pro (Lenovo TB-Q706F)` from [Lenovo Open Source Portal](https://support.lenovo.com/us/en/solutions/HT511330)
